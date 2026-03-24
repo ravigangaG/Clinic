@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Primary Health Care Centre | 24/7 Clinic in Maheru, Punjab</title>
+
+    <!-- SEO Meta Tags -->
+    <meta name="description"
+        content="Primary Health Care Centre provides reliable 24/7 medical treatment including OPD, blood tests, and emergency services in Maheru, Phagwara.">
+    <meta name="keywords"
+        content="clinic in Maheru, doctor near Law Gate, hospital near Phagwara, blood test near Maheru, physiotherapy near Phagwara, 24 hour clinic near Maheru">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons (FontAwesome) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- jQuery CDN for INT219 -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.0/jquery.min.js"></script>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Custom Animation Styles for Tailwind -->
+    <style>
+        @keyframes slideInLeft {
+            from {
+                transform: translateX(-100%);
+                opacity: 0;
+            }
+
+            to {
+                transform: translateX(0);
+                opacity: 1;
+            }
+        }
+
+        .animate-slide-in-left {
+            animation: slideInLeft 1s ease-out forwards;
+        }
+
+        .fade-in-section {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+        }
+
+        .fade-in-section.is-visible {
+            opacity: 1;
+            transform: none;
+        }
+    </style>
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="./styles.css">
+</head>
+
+<body>
+
+    <!-- Floating Action Buttons -->
+    <div class="floating-buttons">
+        <a href="tel:07355226532" class="float-btn emergency-btn" aria-label="Emergency Call">
+            <i class="fa-solid fa-phone-volume"></i>
+        </a>
+        <a href="https://wa.me/917355226532" target="_blank" class="float-btn whatsapp-btn" aria-label="WhatsApp Chat">
+            <i class="fa-brands fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container top-bar-inner">
+            <div class="top-info">
+                <span><i class="fa-solid fa-clock"></i> Open 24 Hours</span>
+                <span><i class="fa-solid fa-phone"></i> 07355226532</span>
+            </div>
+            <div class="top-emergency">
+                <span class="pulse-icon"><i class="fa-solid fa-ambulance"></i></span> 24/7 Emergency Services
+            </div>
+        </div>
+    </div>
+
+    <!-- Header / Navbar -->
+    <header class="header" id="header">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-briefcase-medical logo-icon"></i>
+                <div class="logo-text">
+                    <span class="logo-title">Primary Health</span>
+                    <span class="logo-subtitle">Care Centre</span>
+                </div>
+            </a>
+
+            <!-- Mobile Menu Toggle -->
+            <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <!-- Navigation Links -->
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#doctor" class="nav-link">Doctor</a></li>
+                    <li><a href="#reviews" class="nav-link">Reviews</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="nav-btn-wrapper">
+                    <a href="#appointment" class="btn btn-primary nav-btn">Book Appointment</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero relative bg-cover bg-center"
+        style="background-image: url('https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');"
+        id="home">
+        <div class="hero-overlay absolute inset-0 bg-gradient-to-r from-blue-900/95 to-blue-600/80"></div>
+        <div class="container hero-container relative z-10 px-4 py-20 lg:py-32">
+            <div class="hero-content animate-slide-in-left max-w-2xl">
+                <div
+                    class="badge inline-block bg-blue-100/20 text-blue-100 font-semibold px-4 py-1 rounded-full text-sm mb-6 border border-blue-200/30">
+                    Trusted Healthcare in Maheru</div>
+                <h1
+                    class="hero-title text-4xl md:text-5xl lg:text-6xl font-extrabold text-white mb-6 leading-tight drop-shadow-md">
+                    24/7 Trusted Healthcare Services in Maheru</h1>
+                <p class="hero-description text-lg md:text-xl text-blue-50 mb-8 leading-relaxed">Primary Health Care
+                    Centre provides reliable and affordable medical
+                    treatment including OPD consultation, laboratory tests, physiotherapy, vaccination, accident care,
+                    and emergency services.</p>
+                <div class="hero-cta flex flex-wrap gap-4">
+                    <a href="#appointment"
+                        class="btn btn-primary btn-large bg-blue-600 hover:bg-blue-500 text-white font-bold py-3 px-6 rounded-lg transition transform hover:-translate-y-1 shadow-lg">Book
+                        Appointment <i class="fa-regular fa-calendar-check ml-2"></i></a>
+                    <a href="tel:07355226532"
+                        class="btn btn-outline-white btn-large border-2 border-white text-white hover:bg-white hover:text-blue-900 font-bold py-3 px-6 rounded-lg transition transform hover:-translate-y-1 shadow-lg">Call
+                        Now <i class="fa-solid fa-phone ml-2"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Info Cards (Shifted up over hero) -->
+    <section class="quick-info">
+        <div class="container quick-info-grid">
+            <div class="info-card">
+                <div class="info-icon"><i class="fa-solid fa-user-doctor"></i></div>
+                <h3>Expert Doctors</h3>
+                <p>Experienced professionals dedicated to your health and well-being.</p>
+            </div>
+            <div class="info-card active">
+                <div class="info-icon"><i class="fa-solid fa-truck-medical"></i></div>
+                <h3>24/7 Emergency</h3>
+                <p>Round-the-clock emergency care and immediate medical response.</p>
+            </div>
+            <div class="info-card">
+                <div class="info-icon"><i class="fa-solid fa-vial-circle-check"></i></div>
+                <h3>Fast Lab Reports</h3>
+                <p>Accurate and quick diagnosis with modern laboratory equipment.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services section" id="services">
+        <div class="container">
+            <div class="section-title-wrap">
+                <h4 class="section-subtitle">Our Expertise</h4>
+                <h2 class="section-title">Medical Services</h2>
+                <div class="title-divider"></div>
+            </div>
+
+            <div class="services-grid">
+                <!-- Service 1 -->
+                <div class="card service-card transition-all duration-300 transform hover:scale-105 hover:shadow-2xl">
+                    <div class="card-icon"><i class="fa-solid fa-stethoscope"></i></div>
+                    <h3 class="card-title">OPD Consultation</h3>
+                    <p class="card-desc">Expert medical advice and consultation for all general health issues.</p>
+                </div>
+                <!-- Service 2 -->
+                <div class="card service-card transition-all duration-300 transform hover:scale-105 hover:shadow-2xl">
+                    <div class="card-icon"><i class="fa-solid fa-bed-pulse"></i></div>
+                    <h3 class="card-title">Day Care Services</h3>
+                    <p class="card-desc">Short-term hospital stay for observation, treatment, and recovery.</p>
+                </div>
+                <!-- Service 3 -->
+                <div class="card service-card transition-all duration-300 transform hover:scale-105 hover:shadow-2xl">
+                    <div class="card-icon"><i class="fa-solid fa-heart-pulse"></i></div>
+                    <h3 class="card-title">ECG Testing</h3>
+                    <p class="card-desc">Quick and accurate Electrocardiogram tests for heart monitoring.</p>
+                </div>
+                <!-- Service 4 -->
+                <div class="card service-card transition-all duration-300 transform hover:scale-105 hover:shadow-2xl">
+                    <div class="card-icon"><i class="fa-solid fa-microscope"></i></div>
+                    <h3 class="card-title">Laboratory Blood Tests</h3>
+                    <p class="card-desc">Comprehensive blood testing facilities available with quick reports.</p>
+                </div>
+                <!-- Service 5 -->
+                <div class="card service-card transition-all duration-300 transform hover:scale-105 hover:shadow-2xl">
+                    <div class="card-icon"><i class="fa-solid fa-person-walking-with-cane"></i></div>
+                    <h3 class="card-title">Physiotherapy</h3>
+                    <p class="card-desc">Professional therapy for physical rehabilitation and pain relief.</p>
+                </div>
+                <!-- Service 6 -->
+                <div class="card service-card transition-all duration-300 transform hover:scale-105 hover:shadow-2xl">
+                    <div class="card-icon"><i class="fa-solid fa-kit-medical"></i></div>
+                    <h3 class="card-title">Accident & Emergency</h3>
+                    <p class="card-desc">Immediate medical attention for accidents and severe health emergencies.</p>
+                </div>
+                <!-- Service 7 -->
+                <div class="card service-card transition-all duration-300 transform hover:scale-105 hover:shadow-2xl">
+                    <div class="card-icon"><i class="fa-solid fa-bandage"></i></div>
+                    <h3 class="card-title">Dressing & Wound Care</h3>
+                    <p class="card-desc">Hygienic and professional wound cleaning and dressing services.</p>
+                </div>
+                <!-- Service 8 -->
+                <div class="card service-card transition-all duration-300 transform hover:scale-105 hover:shadow-2xl">
+                    <div class="card-icon"><i class="fa-solid fa-syringe"></i></div>
+                    <h3 class="card-title">Vaccination</h3>
+                    <p class="card-desc">Routine and specialized vaccines to ensure immunity and prevention.</p>
+                </div>
+                <!-- Service 9 -->
+                <div class="card service-card transition-all duration-300 transform hover:scale-105 hover:shadow-2xl">
+                    <div class="card-icon"><i class="fa-solid fa-lungs"></i></div>
+                    <h3 class="card-title">Nebuliser & Steam</h3>
+                    <p class="card-desc">Effective therapies for respiratory issues and chest congestion.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- About Content Grid -->
+    <section class="about section bg-light" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content">
+                    <h4 class="section-subtitle">About Clinic</h4>
+                    <h2 class="section-title" style="text-align: left;">Trusted Healthcare Provider in Maheru</h2>
+                    <div class="title-divider" style="margin-left: 0;"></div>
+
+                    <p class="lead-text">Primary Health Care Centre is dedicated to providing quality healthcare
+                        services with modern diagnostic facilities and experienced medical professionals.</p>
+
+                    <p>Serving Maheru and the nearby Phagwara area, the clinic focuses on patient comfort, fast
+                        diagnosis, and affordable treatment. We handle all routine ailments and complex emergencies
+                        round-the-clock.</p>
+
+                    <ul class="feature-list">
+                        <li><i class="fa-solid fa-check-circle"></i> Experienced doctor and friendly medical staff</li>
+                        <li><i class="fa-solid fa-check-circle"></i> Quick lab reports & modern diagnostics</li>
+                        <li><i class="fa-solid fa-check-circle"></i> Affordable treatment for everyone</li>
+                        <li><i class="fa-solid fa-check-circle"></i> 24/7 medical support</li>
+                    </ul>
+
+                    <a href="#appointment" class="btn btn-primary mt-3">Book Your Visit</a>
+                </div>
+
+                <div class="about-image-wrapper">
+                    <div class="about-image">
+                        <!-- Placeholder generator focusing on medical -->
+                        <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            alt="Modern Hospital Layout">
+                    </div>
+                    <div class="experience-badge">
+                        <span class="number">24/7</span>
+                        <span class="text">Open Care</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why-chooseus section" id="why">
+        <div class="container">
+            <div class="section-title-wrap">
+                <h4 class="section-subtitle">Our Advantages</h4>
+                <h2 class="section-title">Why Choose Us</h2>
+                <div class="title-divider"></div>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-box">
+                    <div class="stat-icon"><i class="fa-solid fa-clock"></i></div>
+                    <h4>24/7 Healthcare Service</h4>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-icon"><i class="fa-solid fa-user-md"></i></div>
+                    <h4>Experienced Doctor</h4>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-icon"><i class="fa-solid fa-file-medical"></i></div>
+                    <h4>Quick Lab Reports</h4>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-icon"><i class="fa-solid fa-hand-holding-dollar"></i></div>
+                    <h4>Affordable Treatment</h4>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-icon"><i class="fa-solid fa-users"></i></div>
+                    <h4>Friendly Medical Staff</h4>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-icon"><i class="fa-solid fa-staff-snake"></i></div>
+                    <h4>Modern Medical Equipment</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Doctor Section -->
+    <section class="doctor section bg-primary-light" id="doctor">
+        <div class="container pattern-bg">
+            <div class="doctor-profile">
+                <div class="doctor-image-col">
+                    <div class="doctor-image">
+                        <!-- Placeholder for Doctor Photo -->
+                        <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            alt="Dr. Sarwan Singh">
+                    </div>
+                </div>
+                <div class="doctor-info-col">
+                    <h4 class="section-subtitle">Meet Our Specialist</h4>
+                    <h2 class="doctor-name">Dr. Sarwan Singh</h2>
+                    <h5 class="doctor-degree">Chief General Physician</h5>
+                    <div class="title-divider ml-0"></div>
+
+                    <p class="doctor-bio">
+                        Dr. Sarwan Singh is a dedicated and experienced medical professional committed to providing
+                        compassionate healthcare services. He focuses on accurate diagnosis and patient-centered
+                        treatment to ensure the best possible recovery.
+                    </p>
+
+                    <div class="specialties">
+                        <h4 class="specialty-title">Specialties:</h4>
+                        <div class="specialty-tags">
+                            <span class="tag">General Medicine</span>
+                            <span class="tag">Infection Treatment</span>
+                            <span class="tag">Emergency Care</span>
+                            <span class="tag">Respiratory Issues</span>
+                            <span class="tag">Fever & Stomach Infections</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="reviews section" id="reviews">
+        <div class="container">
+            <div class="section-title-wrap">
+                <h4 class="section-subtitle">Testimonials</h4>
+                <h2 class="section-title">What Our Patients Say</h2>
+                <div class="title-divider"></div>
+            </div>
+
+            <div class="reviews-grid">
+                <!-- Review 1 -->
+                <div class="card review-card">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="review-text">"Best Doctor and service in town. Recently I got treated for chest
+                        congestion."</p>
+                    <div class="patient-info">
+                        <div class="patient-avatar">H</div>
+                        <h4 class="patient-name">Harminder Bhatia</h4>
+                    </div>
+                    <i class="fa-brands fa-google google-review-icon"></i>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="card review-card">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="review-text">"Staff and doctors are very nice. Waiting time was negligible and treatment
+                        was very satisfactory."</p>
+                    <div class="patient-info">
+                        <div class="patient-avatar">V</div>
+                        <h4 class="patient-name">Vijay Mall</h4>
+                    </div>
+                    <i class="fa-brands fa-google google-review-icon"></i>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="card review-card">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="review-text">"Good choice for treatment. I had nausea, vomiting and fever but recovered
+                        within 2–3 days."</p>
+                    <div class="patient-info">
+                        <div class="patient-avatar">C</div>
+                        <h4 class="patient-name">Crazy RSS</h4>
+                    </div>
+                    <i class="fa-brands fa-google google-review-icon"></i>
+                </div>
+
+                <!-- Review 4 -->
+                <div class="card review-card">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="review-text">"Best in town for emergency and regular checkups."</p>
+                    <div class="patient-info">
+                        <div class="patient-avatar">P</div>
+                        <h4 class="patient-name">Priya Sandhu</h4>
+                    </div>
+                    <i class="fa-brands fa-google google-review-icon"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Appointment Booking Section -->
+    <section class="appointment section bg-light" id="appointment">
+        <div class="container flex-container">
+            <div class="appointment-content">
+                <h4 class="section-subtitle">Book Your Visit</h4>
+                <h2 class="section-title" style="text-align: left;">Make an Appointment Online</h2>
+                <div class="title-divider" style="margin-left: 0;"></div>
+                <p>Fill out the form below to book an appointment with Dr. Sarwan Singh. Our staff will confirm your
+                    appointment shortly. In case of emergency, please call us directly.</p>
+                <div class="contact-methods mt-4">
+                    <div class="method">
+                        <div class="method-icon"><i class="fa-solid fa-phone"></i></div>
+                        <div>
+                            <h5>Call Us</h5>
+                            <p>07355226532</p>
+                        </div>
+                    </div>
+                    <div class="method mt-3">
+                        <div class="method-icon"><i class="fa-solid fa-location-dot"></i></div>
+                        <div>
+                            <h5>Location</h5>
+                            <p>Maheru, Punjab 144411</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-wrapper">
+                <div class="card auth-card bg-white p-6 rounded-lg shadow-xl border border-gray-100">
+                    <h3 class="text-2xl font-bold mb-4 text-blue-900 border-b pb-2">Appointment Form</h3>
+                    <form id="bookingForm" name="appointment" method="POST" data-netlify="true">
+                        <input type="hidden" name="form-name" value="appointment" />
+                        <div class="form-group mb-4">
+                            <label for="patientName" class="block text-gray-700 font-semibold mb-1">Patient Name</label>
+                            <input type="text" id="patientName" name="name"
+                                class="form-control w-full p-2 border rounded focus:ring-2 focus:ring-blue-500 outline-none transition"
+                                placeholder="Enter patient name" required>
+                        </div>
+                        <div class="form-group mb-4">
+                            <label for="phoneNumber" class="block text-gray-700 font-semibold mb-1">Phone Number</label>
+                            <input type="tel" id="phoneNumber" name="phone"
+                                class="form-control w-full p-2 border rounded focus:ring-2 focus:ring-blue-500 outline-none transition"
+                                placeholder="Enter your mobile number" required>
+                        </div>
+                        <div class="form-group mb-4">
+                            <label for="emailAddress" class="block text-gray-700 font-semibold mb-1">Email
+                                Address</label>
+                            <input type="email" id="emailAddress" name="email"
+                                class="form-control w-full p-2 border rounded focus:ring-2 focus:ring-blue-500 outline-none transition"
+                                placeholder="example@email.com" required>
+                        </div>
+                        <div class="form-group mb-4">
+                            <label for="service" class="block text-gray-700 font-semibold mb-1">Select Service</label>
+                            <select id="service" name="service"
+                                class="form-control w-full p-2 border rounded focus:ring-2 focus:ring-blue-500 outline-none transition"
+                                required>
+                                <option value="" disabled selected>Choose a Service</option>
+                                <option value="opd">OPD Consultation</option>
+                                <option value="bloodtest">Blood Tests</option>
+                                <option value="ecg">ECG</option>
+                                <option value="physio">Physiotherapy</option>
+                                <option value="vaccine">Vaccination</option>
+                                <option value="emergency">Emergency Care</option>
+                                <option value="other">Other / Not Sure</option>
+                            </select>
+                        </div>
+                        <div class="form-group mb-4">
+                            <label for="date" class="block text-gray-700 font-semibold mb-1">Preferred Date</label>
+                            <input type="date" id="date" name="date"
+                                class="form-control w-full p-2 border rounded focus:ring-2 focus:ring-blue-500 outline-none transition"
+                                required>
+                        </div>
+                        <div class="form-group mb-6">
+                            <label for="message" class="block text-gray-700 font-semibold mb-1">Message
+                                (Optional)</label>
+                            <textarea id="message" name="message" rows="3"
+                                class="form-control w-full p-2 border rounded focus:ring-2 focus:ring-blue-500 outline-none transition"
+                                placeholder="Any specific symptoms or requests?"></textarea>
+                        </div>
+                        <button type="submit"
+                            class="btn btn-primary btn-block w-full py-3 bg-blue-600 hover:bg-blue-700 text-white font-bold rounded shadow-lg transition transform hover:-translate-y-1">Confirm
+                            Booking</button>
+                    </form>
+                    <div id="formSuccess" class="form-success alert" style="display:none;">
+                        <i class="fa-solid fa-check-circle"></i> Appointment request sent successfully! We will contact
+                        you to confirm.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Map -->
+    <section class="contact section" id="contact">
+        <div class="container">
+            <div class="section-title-wrap">
+                <h4 class="section-subtitle">Reach Us</h4>
+                <h2 class="section-title">Contact & Location</h2>
+                <div class="title-divider"></div>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-details card">
+                    <h3 class="mb-4">Clinic Information</h3>
+
+                    <div class="info-item">
+                        <i class="fa-solid fa-building"></i>
+                        <div>
+                            <h4>Clinic Name</h4>
+                            <p>Primary Health Care Centre</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <div>
+                            <h4>Address</h4>
+                            <p>J&J Empire PG, Law Gate Rd, near Taxi Stand, opposite Sandy Sandwich, Maheru, Punjab
+                                144411</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <i class="fa-solid fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>07355226532</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <i class="fa-solid fa-clock"></i>
+                        <div>
+                            <h4>Hours</h4>
+                            <p>Open 24 Hours</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <i class="fa-solid fa-map-location-dot"></i>
+                        <div>
+                            <h4>Areas Served</h4>
+                            <p>Maheru, Phagwara, and nearby areas</p>
+                        </div>
+                    </div>
+
+                    <div class="action-buttons mt-4">
+                        <a href="tel:07355226532" class="btn btn-primary"><i class="fa-solid fa-phone"></i> Call Now</a>
+                        <a href="https://wa.me/917355226532" target="_blank" class="btn btn-success"><i
+                                class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+                        <a href="https://maps.google.com/?q=Primary+Health+Care+Centre+Maheru+Punjab" target="_blank"
+                            class="btn btn-outline-dark"><i class="fa-solid fa-directions"></i> Get Directions</a>
+                    </div>
+                </div>
+
+                <div class="map-container card">
+                    <!-- Google Maps Embed -->
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13626.879788092791!2d75.71489799999999!3d31.252060899999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x391af54eabab79e5%3A0x6b44ac7dcce5af4!2sMaheru%2C%20Punjab%20144401!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+                        width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer bg-gray-900 text-gray-300 py-16">
+        <div class="container footer-grid grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
+            <div class="footer-col brand-col">
+                <a href="#" class="logo footer-logo">
+                    <i class="fa-solid fa-briefcase-medical logo-icon text-white"></i>
+                    <div class="logo-text">
+                        <span class="logo-title text-white">Primary Health</span>
+                        <span class="logo-subtitle text-white" style="opacity: 0.8;">Care Centre</span>
+                    </div>
+                </a>
+                <p class="footer-desc mt-3">Trusted 24/7 medical care provider in Maheru, Phagwara, focusing on patient
+                    health and recovery.</p>
+                <div class="social-links mt-4">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#doctor">Our Doctor</a></li>
+                    <li><a href="#reviews">Patient Reviews</a></li>
+                    <li><a href="#appointment">Book Appointment</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Our Services</h4>
+                <ul class="footer-links">
+                    <li><a href="#services">OPD Consultation</a></li>
+                    <li><a href="#services">Emergency Care</a></li>
+                    <li><a href="#services">Blood Tests</a></li>
+                    <li><a href="#services">Physiotherapy</a></li>
+                    <li><a href="#services">Vaccination</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col contact-col">
+                <h4>Contact Info</h4>
+                <p><i class="fa-solid fa-location-dot"></i> J&J Empire PG, Law Gate Rd, Maheru, Punjab 144411</p>
+                <p><i class="fa-solid fa-phone"></i> <a href="tel:07355226532">07355226532</a></p>
+                <p><i class="fa-solid fa-envelope"></i> <a
+                        href="mailto:info@primaryhealthcare.in">info@primaryhealthcare.in</a></p>
+                <p><i class="fa-solid fa-clock"></i> Open 24 Hours</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container text-center">
+                <p>&copy; 2024 Primary Health Care Centre. All Rights Reserved. Designed for better care.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
